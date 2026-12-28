@@ -91,7 +91,7 @@ plugins:
 model:
   # Default model to use (can be overridden with --model flag)
   # Both "default" and "model" work as the key name here.
-  default: "nvidia/nemotron-3-super-120b-a12b"
+    default: "nvidia/nemotron-3.5-lightning-30b-a3b"
   
   # Inference provider selection:
   #   "auto"         - Auto-detect from credentials (default)
